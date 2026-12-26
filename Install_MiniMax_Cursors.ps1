@@ -15,7 +15,7 @@ $ErrorActionPreference = "Stop"
 
 if (-not $Theme -and -not $Size -and -not $NoPrompt) {
     Write-Host ""
-    Write-Host "=== MiniMax Wave Cursors v1.0.0 安装向导 ===" -ForegroundColor Cyan
+    Write-Host "=== MiniMax Wave Cursors v1.2.1 安装向导 ===" -ForegroundColor Cyan
 
     Write-Host "第一步：请选择配色主题：" -ForegroundColor Yellow
     Write-Host "  [1] 莓红声波 Coral（草莓玫红到珊瑚橙声波 + 触手动态 + 导播耳麦，推荐）"

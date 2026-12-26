@@ -10,7 +10,7 @@
 
 <br/>
 
-[![Live Playground](https://img.shields.io/badge/🎮_Live_Playground-Try_Online-e9396b?style=for-the-badge)](https://xxwl12122.github.io/minimax-wave-cursors/)&nbsp;&nbsp;[![Download v1.0.0](https://img.shields.io/badge/⬇_Download_v1.0.0_ZIP-24262e?style=for-the-badge)](https://github.com/xxwl12122/minimax-wave-cursors/releases/latest)
+[![Live Playground](https://img.shields.io/badge/🎮_Live_Playground-Try_Online-e9396b?style=for-the-badge)](https://xxwl12122.github.io/minimax-wave-cursors/)&nbsp;&nbsp;[![Download v1.2.1](https://img.shields.io/badge/⬇_Download_v1.2.1_ZIP-24262e?style=for-the-badge)](https://github.com/xxwl12122/minimax-wave-cursors/releases/latest)
 
 <br/>
 
@@ -57,7 +57,7 @@
 
 ## 🚀 Quick Install
 
-1. Download and **fully extract** `MiniMax-Wave-Cursors-v1.0.0.zip` from [**Releases**](https://github.com/xxwl12122/minimax-wave-cursors/releases/latest) (verified via `SHA256SUMS.txt`).
+1. Download and **fully extract** `MiniMax-Wave-Cursors-v1.2.1.zip` from [**Releases**](https://github.com/xxwl12122/minimax-wave-cursors/releases/latest) (verified via `SHA256SUMS.txt`).
 2. Double-click **`Install.bat`** and pick your Theme (`Coral` / `Cyber`), Size (`Mini` / `Standard` / `Large`), and Arrow mode (`Static` / `Breathing`).
 3. To restore your previous scheme or cleanly uninstall, double-click **`Restore_Default.bat`**.
 
